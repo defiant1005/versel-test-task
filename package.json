@@ -1,0 +1,64 @@
+{
+    "name": "roomly",
+    "version": "1.0.0",
+    "private": true,
+    "type": "module",
+    "engines": {
+        "node": "^22.13.0 || >=24"
+    },
+    "scripts": {
+        "dev": "vite",
+        "build": "yarn typecheck && vite build",
+        "preview": "vite preview",
+        "typecheck": "vue-tsc --noEmit",
+        "test": "vitest run",
+        "test:watch": "vitest",
+        "lint": "eslint src tests *.config.js vite.config.ts --max-warnings 0",
+        "stylelint": "stylelint \"src/**/*.{scss,vue}\" --max-warnings 0",
+        "format": "prettier . --write",
+        "format:check": "prettier . --check",
+        "fix": "yarn lint --fix && yarn stylelint --fix && yarn format",
+        "verify": "yarn format:check && yarn lint && yarn stylelint && yarn test && yarn build",
+        "check": "yarn verify"
+    },
+    "dependencies": {
+        "@fontsource-variable/manrope": "^5.3.2",
+        "@lucide/vue": "^1.94.0",
+        "vue": "^3.5.48"
+    },
+    "devDependencies": {
+        "@eslint/js": "^10.0.1",
+        "@testing-library/dom": "^10.4.2",
+        "@types/node": "^24.19.5",
+        "@vitejs/plugin-vue": "^6.1.2",
+        "autoprefixer": "^10.5.4",
+        "eslint": "^10.8.1",
+        "eslint-plugin-unused-imports": "^4.4.1",
+        "eslint-plugin-vue": "^10.10.0",
+        "globals": "^17.11.0",
+        "jsdom": "^27.4.0",
+        "postcss": "^8.5.26",
+        "postcss-html": "^2.0.0",
+        "postcss-scss": "^4.0.9",
+        "prettier": "^3.10.3",
+        "sass": "^1.102.0",
+        "stylelint": "^17.14.1",
+        "stylelint-config-html": "^2.0.0",
+        "stylelint-config-recess-order": "^7.8.0",
+        "stylelint-config-recommended": "^18.0.0",
+        "stylelint-config-recommended-scss": "^17.0.1",
+        "stylelint-config-recommended-vue": "^2.0.0",
+        "stylelint-config-standard-scss": "^17.0.0",
+        "stylelint-order": "^8.1.1",
+        "typescript": "5.9",
+        "typescript-eslint": "^8.67.0",
+        "vite": "^8.2.4",
+        "vitest": "^4.1.12",
+        "vue-eslint-parser": "^10.4.1",
+        "vue-tsc": "^3.4.4"
+    },
+    "packageManager": "yarn@1.22.22",
+    "browserslist": [
+        "cover 99.5%"
+    ]
+}

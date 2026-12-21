@@ -1,0 +1,12 @@
+node_modules/
+dist/
+coverage/
+output/
+.playwright-cli/
+.DS_Store
+.idea/
+*.local
+*.log
+
+.eslintcache
+.stylelintcache

@@ -1,0 +1,49 @@
+@use "@/shared/styles/breakpoints" as screen;
+
+dialog {
+    width: min(420px, 92vw);
+    max-width: none;
+    max-height: 90dvh;
+    padding: 0;
+    color: var(--text);
+    border: 0;
+    border-radius: 20px;
+    box-shadow: 0 16px 64px rgb(26 18 61 / 18%);
+
+    &::backdrop {
+        background: rgb(26 21 52 / 32%);
+    }
+}
+
+body:has(dialog[open]) {
+    overflow: hidden;
+}
+
+.modal {
+    padding: 26px;
+    font-size: 14px;
+
+    h2 {
+        padding-right: 20px;
+    }
+
+    p,
+    ul {
+        margin: 16px 0 22px;
+        line-height: 1.65;
+        color: #56586e;
+        overflow-wrap: anywhere;
+    }
+
+    ul {
+        padding-inline-start: 18px;
+    }
+
+    li + li {
+        margin-top: 8px;
+    }
+
+    @media (width <= screen.$small-mobile) {
+        padding: 22px 18px;
+    }
+}
